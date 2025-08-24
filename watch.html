@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Time Watch</title>
+    <link rel="stylesheet" href="watch.css">
+</head>
+<body>
+    <div class="watch-container">
+        <h1 class="watch-title">India Time Watch</h1>
+        
+        <div class="clock-wrapper">
+            <div class="clock" id="clock">
+                <div class="clock-face">
+                    <!-- Clock markers -->
+                    <div class="clock-marker hour-marker" style="transform: rotate(0deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(30deg)"></div>
+                    <div class="clock-marker hour-marker" style="transform: rotate(60deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(90deg)"></div>
+                    <div class="clock-marker hour-marker" style="transform: rotate(120deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(150deg)"></div>
+                    <div class="clock-marker hour-marker" style="transform: rotate(180deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(210deg)"></div>
+                    <div class="clock-marker hour-marker" style="transform: rotate(240deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(270deg)"></div>
+                    <div class="clock-marker hour-marker" style="transform: rotate(300deg)"></div>
+                    <div class="clock-marker" style="transform: rotate(330deg)"></div>
+                    
+                    <!-- Clock numbers -->
+                    <div class="clock-number">
+                        <span style="top: 10px; left: 50%; transform: translateX(-50%);">12</span>
+                        <span style="top: 50%; right: 10px; transform: translateY(-50%);"></span>
+                        <span style="bottom: 10px; left: 50%; transform: translateX(-50%);">6</span>
+                        <span style="top: 50%; left: 10px; transform: translateY(-50%);">9</span>
+                    </div>
+                    
+                    <!-- Clock hands -->
+                    <div class="hand hour-hand" id="hour-hand"></div>
+                    <div class="hand minute-hand" id="minute-hand"></div>
+                    <div class="hand second-hand" id="second-hand"></div>
+                    
+                    <!-- Center dot -->
+                    <div class="center-dot"></div>
+                    
+                    <!-- Digital Date Display inside the clock -->
+                    <div class="digital-date" id="date-display">DD/MM/YYYY</div>
+                </div>
+                
+                <!-- Set Time Button -->
+                <button class="set-time-btn" id="set-time-btn">⚙️</button>
+            </div>
+        </div>
+
+        <!-- Time Setting Modal -->
+        <div class="time-modal" id="time-modal">
+            <h2>Set Time & Date</h2>
+            <input type="time" class="time-input" id="time-input">
+            <input type="date" class="date-input" id="date-input">
+            <div class="modal-buttons">
+                <button class="modal-btn save-btn" id="save-time">Save</button>
+                <button class="modal-btn cancel-btn" id="cancel-time">Cancel</button>
+            </div>
+            <button class="modal-btn reset-btn" id="reset-time">Reset to Current Time</button>
+        </div>
+    </div>
+
+    <script src="watch.js"></script>
+</body>
+</html>
